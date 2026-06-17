@@ -1,0 +1,57 @@
+Dataset Download Status — 2026-06-15
+=====================================
+
+BERHASIL DIUNDUH
+----------------
+✅ FairFace (dataset #4)
+   Lokasi: data/raw/fairface/
+   - images_padding0.25/  → 97,698 gambar (extracted)
+   - fairface_images_padding0.25.zip (552 MB backup)
+   - fairface_label_train.csv + fairface_label_val.csv
+   - hf_parquet/0.25/     → parquet HuggingFace (538 MB)
+
+✅ UTKFace (dataset #5)
+   Lokasi: data/raw/utkface/
+   - in_the_wild/         → 24,106 gambar (2.7 GB, extracted dari 3 part tar.gz)
+   - aligned_cropped_hf/  → 23,708 gambar cropped (281 MB, mirror HuggingFace)
+
+✅ GitHub Repos (dataset #1 repo, #7 repo)
+   Lokasi: data/repos/
+   - Indonesian-Ethnicity-Recognition/
+   - fairface/
+   - face-ethnicity-recognition/
+
+PENGGANTI TELKOM (link mati)
+----------------------------
+⭐ IMSFD — Indonesian Muslim Student Face Dataset (dataset #2)
+   Status: ✅ DIUNDUH dari Kaggle mirror (1.7 GB, 9,285 gambar)
+   Lokasi: data/raw/imsfd/IMSFD/
+   Struktur: Train/Test → per student ID + gender
+   Catatan: label etnis ada di metadata Mendeley (file terpisah), perlu mapping manual
+
+⭐ FairFace Southeast Asian (proxy regional)
+   Status: ✅ SIAP (12,210 gambar)
+   Lokasi: data/raw/fairface_southeast_asian/
+   Build: python scripts/build_fairface_southeast_asian.py
+
+❌ Telkom University — 5 Etnis (dataset #1) — LINK MATI
+   Google Drive offline / tidak public
+   Tidak ada mirror publik yang ditemukan (Jun 2026)
+
+⚠️ Kaggle Indonesian Public Figure (dataset #6)
+   Butuh Kaggle API key (~/.kaggle/kaggle.json)
+   Link: https://www.kaggle.com/datasets/arifnuriman/indonesian-public-figure-faces
+
+TIDAK TERSEDIA PUBLIK
+---------------------
+❌ Aceh vs Non-Aceh (dataset #3) — hubungi peneliti @unsyiah_lib
+
+TOTAL UKURAN SAAT INI
+---------------------
+fairface:  ~1.9 GB
+utkface:   ~3.0 GB
+repos:     ~15 MB
+TOTAL:     ~4.9 GB
+
+Script ulang download: ./scripts/download_all_datasets.sh all
+Log: data/download_logs/

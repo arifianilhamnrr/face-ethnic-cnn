@@ -1,0 +1,27 @@
+# Core ML
+torch
+torchvision
+torchaudio
+
+# Web UI (Gradio recommended for rapid ML demo with webcam)
+gradio>=4.0
+
+# Computer Vision & Utils
+opencv-python-headless
+Pillow
+numpy
+pandas
+matplotlib
+scikit-learn
+
+# Training helpers
+tqdm
+albumentations
+
+# Face detection (lightweight, good for webcam preprocessing)
+mediapipe
+
+# Optional nice-to-have (uncomment if needed)
+# timm               # more backbones
+# onnxruntime        # for optimized inference later
+# gradio[websockets] # if using advanced streaming

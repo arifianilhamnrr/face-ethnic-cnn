@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtualenv (we use global .venv at /root/.venv)
+.venv/
+venv/
+ENV/
+env/
+
+# Data & models (large)
+data/raw/
+data/processed/
+*.zip
+*.tar.gz
+*.pth
+*.pt
+*.onnx
+checkpoints/*
+!checkpoints/.gitkeep
+models/*
+!models/.gitkeep
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs & outputs
+*.log
+runs/
+wandb/
+outputs/
+tensorboard/
+
+# Gradio temp
+gradio_cached_examples/
+flagged/

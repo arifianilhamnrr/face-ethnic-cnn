@@ -1,0 +1,41 @@
+[05:38:46] GitHub: clone repos pendukung...
+Cloning into '/root/face-ethnic-cnn/data/repos/Indonesian-Ethnicity-Recognition'...
+[05:38:47] GitHub: cloned Indonesian-Ethnicity-Recognition
+Cloning into '/root/face-ethnic-cnn/data/repos/fairface'...
+[05:38:47] GitHub: cloned fairface
+Cloning into '/root/face-ethnic-cnn/data/repos/face-ethnicity-recognition'...
+Updating files:  41% (26/63)Updating files:  42% (27/63)Updating files:  44% (28/63)Updating files:  46% (29/63)Updating files:  47% (30/63)Updating files:  49% (31/63)Updating files:  50% (32/63)Updating files:  52% (33/63)Updating files:  53% (34/63)Updating files:  55% (35/63)Updating files:  57% (36/63)Updating files:  58% (37/63)Updating files:  60% (38/63)Updating files:  61% (39/63)Updating files:  63% (40/63)Updating files:  65% (41/63)Updating files:  66% (42/63)Updating files:  68% (43/63)Updating files:  69% (44/63)Updating files:  71% (45/63)Updating files:  73% (46/63)Updating files:  74% (47/63)Updating files:  76% (48/63)Updating files:  77% (49/63)Updating files:  79% (50/63)Updating files:  80% (51/63)Updating files:  82% (52/63)Updating files:  84% (53/63)Updating files:  85% (54/63)Updating files:  87% (55/63)Updating files:  88% (56/63)Updating files:  90% (57/63)Updating files:  92% (58/63)Updating files:  93% (59/63)Updating files:  95% (60/63)Updating files:  96% (61/63)Updating files:  98% (62/63)Updating files: 100% (63/63)Updating files: 100% (63/63), done.
+[05:38:55] GitHub: cloned face-ethnicity-recognition
+[05:38:55] FairFace: download dari HuggingFace (padding 0.25)...
+[05:38:55] IMSFD: mulai download dari Mendeley...
+[05:38:55] UTKFace: download aligned & cropped (107MB)...
+[05:38:55] Telkom: mulai download Google Drive folder...
+[05:38:55] Kaggle: SKIP — tidak ada ~/.kaggle/kaggle.json (butuh API key dari kaggle.com/settings)
+usage: gdown [-h] [-V] [-O OUTPUT] [-q] [--proxy PROXY] [--speed SPEED]
+             [--no-cookies] [--no-check-certificate] [--continue] [--folder]
+             [--json] [--format FORMAT] [--user-agent USER_AGENT]
+             url_or_id
+gdown: error: unrecognized arguments: --remaining-ok
+usage: gdown [-h] [-V] [-O OUTPUT] [-q] [--proxy PROXY] [--speed SPEED]
+             [--no-cookies] [--no-check-certificate] [--continue] [--folder]
+             [--json] [--format FORMAT] [--user-agent USER_AGENT]
+             url_or_id
+gdown: error: unrecognized arguments: --remaining-ok
+Warning: `huggingface-cli` is deprecated and no longer works. Use `hf` instead.
+
+Hint: `hf` is already installed! Use it directly.
+
+Hint: Examples:
+  hf auth login
+  hf download unsloth/gemma-4-31B-it-GGUF
+  hf upload my-cool-model . .
+  hf models ls --search "gemma"
+  hf repos ls --format json
+  hf jobs run python:3.12 python -c 'print("Hello!")'
+  hf --help
+
+[05:38:56] IMSFD: file f205d393-cbc7-4662-a143-bcf9a1c70bc4 HTTP error
+[05:38:57] IMSFD: file e6dbd733-cbce-4808-92e0-7de4f14edae6 HTTP error
+[05:38:57] IMSFD: file 1da0d86a-40a0-4c6c-8017-bcc36632abce HTTP error
+[05:38:57] IMSFD: otomatis gagal — perlu download manual dari https://data.mendeley.com/datasets/f6f3y6ndgw/1
+[05:38:57] === SEMUA DOWNLOAD SELESAI (cek log di data/download_logs/) ===
